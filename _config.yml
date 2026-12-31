@@ -1,0 +1,7 @@
+# The Rack & Ruin website: support page and privacy policy, served by GitHub Pages.
+# These three files go at the top of a public repository. The game's own repository stays private.
+title: Rack & Ruin
+description: A data center building game. Support and privacy policy.
+theme: minima
+header_pages:
+  - privacy.md
